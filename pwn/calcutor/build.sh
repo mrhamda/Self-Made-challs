@@ -1,0 +1,1 @@
+echo DH{N3V3R_U53_3V4L_1T_15_D4NG3R0U5!} > container/flag.txt

@@ -1,0 +1,28 @@
+title: Math app for nerds 
+description: I just made a simple C program to check statistics and added functionality to check whether a number is odd, among other features. There is a vulnerability hidden in the obfuscated code good luck finding it.
+authors:
+- Abdullah Hamdan
+categories:
+- pwn
+- rev
+
+flag_format_prefix: DH{
+flags: ju5t_1nt3g3r_und3rfl0w
+
+service:
+  type: tcp
+  image: container
+  internal_port: 1337
+  external_port: 46767
+  privileged: true
+
+downloadable_files:
+- container/chall
+- chall.c
+
+custom:
+  build_script: build.sh
+  publish: true
+difficulty: 2
+
+

@@ -1,0 +1,26 @@
+title: I made python calculator
+description: Well, I just learned Python yesterday and decided to make my first calculator. There is no way you can use it against me to get the flag.
+authors:
+- Abdullah Hamdan
+categories:
+- pwn
+
+flag_format_prefix: DH{
+flags: N3V3R_U53_3V4L_1T_15_D4NG3R0U5
+
+service:
+  type: tcp
+  image: container
+  internal_port: 1337
+  external_port: 46767
+  privileged: true
+
+downloadable_files:
+- container/chall.py
+
+custom:
+  build_script: build.sh
+  publish: true
+difficulty: 2
+
+
